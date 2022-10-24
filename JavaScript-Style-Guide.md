@@ -1,5 +1,3 @@
-# JavaScript Style Guide
-
 해당 자바스크립트 스타일 가이드는 [Airbnb 자바스크립트 스타일 가이드](https://github.com/airbnb/javascript)와 [Naver JavaScript Style Guide](https://github.com/naver/eslint-config-naver/blob/master/STYLE_GUIDE.md)를 기준으로 작성되었습니다.  
 
 ## Table of Contents
